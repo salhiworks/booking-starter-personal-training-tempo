@@ -18,7 +18,7 @@ Open and change only these files; don't explore the rest of the project:
 2. index.html and admin/index.html — the studio name, city and description in <title>,
    the meta description and the og tags.
 3. src/content/site.ts — rewrite every DEFAULT text for my studio: the name mark
-   (brand.wordmark — one short word), the line above the headline, headline,
+   (brand.wordmark, up to 40 characters), the line above the headline, headline,
    introduction, the first-timer link, the hero caption, the coaching statement and
    principles, the sessions intro and group notes, the studio text and facts, the four
    training steps and their note, Good to know answers, the arriving note and the search
